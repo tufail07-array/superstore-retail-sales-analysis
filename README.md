@@ -81,17 +81,15 @@ Higher discount levels were also associated with weaker profitability in the ana
 
 ## Project Structure
 
-```text
 Superstore-Retail-Sales-Analysis/
 │
 ├── Superstore_Retail_Sales_Analysis.xlsx
 ├── README.md
 │
 └── Screenshots/
-    ├── kpi_filters.png
-    ├── chart_analysis.png
-    └── business_insights.png
-```
+    ├── All charts.jpg
+    ├── KPI and Slicers.jpg
+    └── Key Business Findings.jpg
 
 ## Author
 
