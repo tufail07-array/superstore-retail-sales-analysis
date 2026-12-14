@@ -47,19 +47,21 @@ This project analyzes retail sales data to understand sales performance, profita
 - Order Date timeline.
 - Business findings and recommendations.
 
+
 ## Dashboard Screenshots
 
 ### 1. KPI Cards and Interactive Filters
 
-![KPI Cards and Filters](Screenshots/kpi_filters.png)
+![KPI Cards and Filters](KPI%20and%20Slicers.jpg)
 
 ### 2. Sales and Profitability Analysis
 
-![Chart Analysis](Screenshots/chart_analysis.png)
+![Chart Analysis](All%20charts.jpg)
 
 ### 3. Business Insights
 
-![Business Insights](Screenshots/business_insights.png)
+![Business Insights](Key%20Business%20Findings.jpg)
+
 
 ## Key Business Insights
 
